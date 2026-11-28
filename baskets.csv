@@ -1,0 +1,601 @@
+basket_id,items
+1,Camera|Memory card
+2,Camera|Memory card|Tripod
+3,Camera|Memory card|Tripod
+4,Projector
+5,Audio recorder|Memory card|Microphone
+6,Audio recorder|Memory card|Tripod
+7,Camera|Memory card
+8,Camera|Memory card|Tripod|Microphone
+9,Projector
+10,Projector
+11,Camera|Memory card|Tripod|Microphone
+12,Projector|Screen
+13,Camera
+14,Camera|Memory card
+15,Camera|Memory card|Microphone
+16,Audio recorder|Memory card
+17,Camera|Tripod
+18,Camera|Memory card|Tripod
+19,Audio recorder|Memory card|Tripod
+20,Projector|Screen
+21,Projector|Screen
+22,Audio recorder|Memory card|Microphone
+23,Audio recorder|Memory card
+24,Audio recorder|Memory card|Microphone
+25,Audio recorder|Memory card|Microphone
+26,Projector|Tripod|Screen
+27,Camera|Memory card|Tripod|Microphone
+28,Camera|Memory card
+29,Camera|Memory card|Tripod
+30,Camera|Memory card|Microphone
+31,Camera|Memory card|Tripod
+32,Camera|Memory card
+33,Projector|Screen
+34,Camera|Tripod
+35,Camera|Memory card|Tripod
+36,Audio recorder
+37,Projector
+38,Camera|Memory card|Microphone
+39,Camera|Memory card|Tripod
+40,Camera|Memory card|Tripod|Microphone
+41,Camera|Tripod
+42,Camera|Memory card
+43,Camera
+44,Audio recorder|Memory card|Tripod|Microphone
+45,Audio recorder|Microphone
+46,Projector|Screen
+47,Projector
+48,Camera|Memory card|Microphone
+49,Camera|Memory card|Tripod
+50,Camera|Tripod
+51,Audio recorder|Microphone
+52,Camera|Tripod
+53,Camera|Tripod|Screen
+54,Camera|Memory card
+55,Audio recorder|Memory card
+56,Camera|Memory card|Tripod
+57,Audio recorder|Memory card|Microphone
+58,Audio recorder|Microphone
+59,Camera|Memory card|Tripod
+60,Camera|Memory card|Tripod
+61,Audio recorder|Memory card
+62,Audio recorder
+63,Projector|Screen
+64,Audio recorder|Tripod
+65,Camera|Memory card|Tripod
+66,Camera|Memory card|Tripod
+67,Camera
+68,Camera|Memory card|Tripod
+69,Projector|Screen
+70,Camera|Memory card
+71,Audio recorder|Memory card|Microphone
+72,Camera|Memory card|Tripod
+73,Camera|Memory card|Tripod|Microphone
+74,Audio recorder|Memory card|Microphone|Screen
+75,Camera|Memory card|Tripod
+76,Projector
+77,Audio recorder|Memory card|Microphone
+78,Audio recorder|Memory card|Microphone
+79,Camera|Memory card
+80,Projector|Memory card|Screen
+81,Camera|Memory card|Tripod
+82,Camera|Memory card|Tripod
+83,Camera|Memory card|Tripod
+84,Projector|Screen
+85,Camera|Memory card|Tripod|Microphone
+86,Projector
+87,Camera|Memory card|Tripod
+88,Projector|Screen
+89,Projector|Screen
+90,Camera|Memory card
+91,Audio recorder|Memory card
+92,Camera|Memory card|Tripod|Microphone
+93,Camera|Tripod
+94,Camera|Memory card|Tripod
+95,Projector
+96,Audio recorder|Memory card|Microphone
+97,Projector
+98,Projector|Screen
+99,Projector
+100,Camera|Memory card|Tripod
+101,Camera|Memory card|Screen
+102,Camera|Memory card
+103,Projector|Tripod|Screen
+104,Audio recorder|Memory card
+105,Projector|Screen
+106,Audio recorder|Memory card|Microphone
+107,Projector
+108,Projector|Screen
+109,Camera|Memory card
+110,Camera|Memory card|Tripod
+111,Camera|Memory card
+112,Audio recorder|Microphone
+113,Camera
+114,Camera
+115,Projector|Memory card|Screen
+116,Audio recorder|Memory card|Microphone
+117,Audio recorder|Memory card|Microphone
+118,Audio recorder|Memory card|Microphone
+119,Camera|Memory card
+120,Audio recorder|Microphone
+121,Camera|Memory card
+122,Projector
+123,Camera
+124,Audio recorder|Tripod
+125,Camera|Memory card|Tripod
+126,Camera|Memory card|Tripod
+127,Camera
+128,Audio recorder|Memory card|Tripod|Microphone
+129,Projector
+130,Camera|Memory card|Tripod
+131,Audio recorder|Microphone
+132,Camera
+133,Camera|Memory card
+134,Camera|Memory card|Tripod
+135,Camera|Memory card|Tripod
+136,Audio recorder|Memory card|Microphone
+137,Camera|Memory card
+138,Projector|Memory card
+139,Camera|Memory card|Tripod
+140,Camera|Tripod
+141,Audio recorder|Memory card|Microphone
+142,Audio recorder|Memory card|Microphone
+143,Camera|Memory card
+144,Camera|Memory card|Tripod
+145,Audio recorder|Memory card|Microphone
+146,Camera
+147,Projector|Screen
+148,Camera|Tripod
+149,Camera|Memory card|Tripod
+150,Audio recorder|Tripod|Microphone
+151,Projector|Screen
+152,Camera|Memory card|Tripod
+153,Projector
+154,Camera|Memory card|Tripod
+155,Audio recorder|Memory card|Microphone
+156,Projector
+157,Camera|Memory card|Tripod
+158,Projector
+159,Camera|Memory card|Tripod
+160,Projector|Screen
+161,Camera|Memory card|Tripod
+162,Camera|Memory card|Tripod
+163,Camera|Memory card|Tripod
+164,Audio recorder|Memory card|Microphone
+165,Camera|Memory card|Tripod
+166,Audio recorder
+167,Camera|Memory card
+168,Camera
+169,Audio recorder|Memory card|Microphone
+170,Camera|Tripod|Screen
+171,Camera|Memory card|Tripod
+172,Audio recorder|Memory card
+173,Camera|Memory card|Tripod|Screen
+174,Projector|Tripod|Screen
+175,Audio recorder|Memory card|Tripod|Microphone
+176,Projector|Screen
+177,Camera
+178,Projector
+179,Audio recorder|Microphone
+180,Audio recorder|Memory card|Microphone
+181,Camera|Memory card|Tripod
+182,Camera|Memory card
+183,Projector
+184,Audio recorder|Memory card|Microphone
+185,Audio recorder|Memory card|Microphone
+186,Camera|Memory card|Tripod
+187,Camera|Memory card
+188,Projector|Microphone|Screen
+189,Camera|Memory card|Tripod
+190,Projector|Tripod|Screen
+191,Projector|Memory card|Screen
+192,Audio recorder|Memory card|Tripod|Microphone
+193,Camera|Memory card
+194,Camera|Memory card|Tripod
+195,Camera|Memory card|Tripod
+196,Audio recorder|Memory card
+197,Audio recorder|Memory card|Microphone|Screen
+198,Audio recorder|Memory card|Microphone
+199,Audio recorder|Memory card|Microphone
+200,Projector|Screen
+201,Camera|Memory card
+202,Projector
+203,Camera|Memory card
+204,Camera|Memory card|Tripod
+205,Audio recorder|Memory card|Microphone
+206,Audio recorder|Memory card|Microphone
+207,Camera|Memory card|Tripod
+208,Projector|Screen
+209,Projector|Screen
+210,Camera
+211,Projector|Screen
+212,Camera|Memory card|Tripod
+213,Audio recorder|Memory card|Microphone
+214,Audio recorder|Memory card
+215,Audio recorder|Memory card|Microphone
+216,Camera|Memory card|Tripod
+217,Audio recorder|Memory card
+218,Camera|Memory card|Tripod|Microphone
+219,Camera|Memory card
+220,Camera|Memory card|Tripod
+221,Camera|Memory card
+222,Audio recorder|Memory card|Tripod
+223,Audio recorder|Microphone
+224,Audio recorder|Memory card
+225,Camera
+226,Audio recorder|Memory card
+227,Camera|Memory card|Tripod
+228,Camera|Memory card|Tripod
+229,Camera|Memory card
+230,Audio recorder|Memory card|Microphone
+231,Audio recorder|Memory card|Tripod
+232,Camera|Memory card|Tripod
+233,Camera|Memory card|Tripod
+234,Audio recorder|Memory card|Microphone|Screen
+235,Camera|Memory card|Tripod
+236,Camera|Memory card|Tripod
+237,Camera|Memory card|Tripod
+238,Audio recorder|Memory card|Microphone
+239,Audio recorder|Memory card
+240,Camera|Memory card|Tripod
+241,Camera|Memory card|Tripod
+242,Camera|Memory card
+243,Projector|Screen
+244,Camera|Memory card
+245,Camera|Memory card|Tripod
+246,Camera|Memory card|Tripod
+247,Audio recorder|Memory card|Microphone
+248,Audio recorder|Memory card|Microphone
+249,Audio recorder|Memory card|Microphone
+250,Audio recorder|Microphone
+251,Audio recorder|Memory card|Microphone
+252,Camera|Tripod
+253,Camera|Memory card|Tripod|Screen
+254,Camera|Tripod
+255,Camera|Memory card
+256,Projector|Screen
+257,Camera
+258,Camera|Memory card|Tripod
+259,Camera|Memory card|Tripod
+260,Camera|Memory card|Tripod
+261,Camera|Memory card|Tripod
+262,Projector|Microphone|Screen
+263,Camera|Memory card|Tripod
+264,Projector|Memory card|Screen
+265,Camera|Memory card
+266,Audio recorder|Memory card|Microphone
+267,Projector|Memory card|Screen
+268,Audio recorder|Memory card|Microphone
+269,Camera|Memory card|Tripod
+270,Projector
+271,Audio recorder|Memory card|Microphone
+272,Audio recorder|Microphone
+273,Audio recorder|Memory card|Microphone
+274,Audio recorder|Tripod
+275,Projector
+276,Projector|Memory card
+277,Camera|Memory card
+278,Audio recorder|Memory card
+279,Camera|Memory card|Tripod|Microphone
+280,Projector|Screen
+281,Projector|Memory card|Tripod|Screen
+282,Projector|Tripod|Screen
+283,Camera
+284,Camera|Memory card|Tripod
+285,Camera
+286,Projector|Screen
+287,Audio recorder|Memory card
+288,Projector|Screen
+289,Audio recorder|Memory card|Microphone
+290,Camera|Microphone
+291,Camera|Tripod
+292,Camera|Memory card|Tripod
+293,Camera|Memory card|Tripod|Microphone
+294,Audio recorder|Memory card|Tripod|Screen
+295,Camera|Tripod
+296,Projector|Screen
+297,Camera|Memory card|Tripod
+298,Projector|Microphone
+299,Projector|Screen
+300,Camera|Tripod
+301,Camera|Memory card
+302,Camera|Tripod|Microphone
+303,Audio recorder|Memory card|Tripod
+304,Projector|Microphone
+305,Audio recorder|Memory card
+306,Camera|Microphone
+307,Camera|Memory card|Tripod|Microphone
+308,Camera|Memory card
+309,Projector|Tripod
+310,Camera|Memory card|Tripod
+311,Audio recorder|Memory card|Microphone
+312,Audio recorder|Memory card|Microphone
+313,Camera|Memory card
+314,Audio recorder|Tripod
+315,Audio recorder
+316,Audio recorder|Memory card|Microphone
+317,Audio recorder|Memory card
+318,Camera|Memory card|Microphone
+319,Camera|Memory card|Tripod
+320,Projector|Microphone|Screen
+321,Camera|Memory card|Tripod
+322,Audio recorder|Memory card|Microphone
+323,Projector|Screen
+324,Audio recorder|Memory card|Microphone
+325,Camera|Memory card|Tripod
+326,Audio recorder|Memory card|Microphone
+327,Audio recorder|Tripod
+328,Camera|Memory card
+329,Audio recorder|Microphone
+330,Projector|Screen
+331,Projector|Memory card|Screen
+332,Projector
+333,Camera|Memory card|Tripod|Microphone
+334,Audio recorder|Tripod|Microphone
+335,Camera|Memory card
+336,Projector|Microphone|Screen
+337,Audio recorder|Microphone
+338,Camera|Memory card
+339,Audio recorder|Memory card|Tripod
+340,Camera
+341,Audio recorder|Memory card|Microphone
+342,Camera|Memory card
+343,Camera|Memory card|Tripod
+344,Projector
+345,Audio recorder
+346,Camera|Tripod
+347,Camera|Memory card|Tripod
+348,Audio recorder
+349,Camera|Memory card|Tripod
+350,Camera|Tripod
+351,Projector|Screen
+352,Camera|Memory card|Tripod|Screen
+353,Projector|Memory card
+354,Camera|Tripod|Microphone
+355,Camera|Memory card|Tripod|Screen
+356,Camera|Memory card
+357,Projector
+358,Projector|Memory card
+359,Camera
+360,Audio recorder|Memory card
+361,Camera|Memory card|Tripod|Microphone
+362,Camera|Memory card|Tripod
+363,Camera|Memory card|Tripod|Screen
+364,Projector|Screen
+365,Camera
+366,Projector
+367,Audio recorder|Memory card
+368,Audio recorder|Memory card|Microphone
+369,Projector
+370,Camera|Memory card|Tripod
+371,Audio recorder|Memory card
+372,Projector|Screen
+373,Camera|Memory card|Microphone
+374,Audio recorder|Memory card|Microphone
+375,Projector|Memory card|Tripod|Screen
+376,Audio recorder|Memory card|Microphone
+377,Audio recorder|Memory card|Microphone
+378,Projector|Screen
+379,Camera|Memory card
+380,Audio recorder|Microphone
+381,Audio recorder|Memory card
+382,Audio recorder|Microphone
+383,Audio recorder|Memory card|Microphone
+384,Projector|Screen
+385,Camera|Memory card
+386,Projector|Screen
+387,Projector|Memory card
+388,Projector
+389,Camera|Memory card
+390,Camera|Memory card|Microphone
+391,Projector|Screen
+392,Audio recorder|Memory card
+393,Projector|Tripod|Screen
+394,Projector|Screen
+395,Projector|Screen
+396,Projector|Screen
+397,Audio recorder|Memory card
+398,Projector|Screen
+399,Camera
+400,Audio recorder|Memory card
+401,Camera|Memory card|Tripod|Microphone
+402,Camera|Memory card
+403,Camera
+404,Audio recorder|Memory card|Microphone
+405,Projector
+406,Camera|Memory card|Tripod
+407,Camera|Memory card|Tripod
+408,Camera|Memory card|Tripod
+409,Camera
+410,Projector|Screen
+411,Projector|Screen
+412,Camera|Memory card|Tripod
+413,Camera|Memory card|Tripod|Screen
+414,Audio recorder|Memory card|Microphone
+415,Camera
+416,Camera|Memory card
+417,Audio recorder|Memory card|Microphone
+418,Projector|Screen
+419,Camera|Memory card|Tripod|Microphone
+420,Projector|Screen
+421,Audio recorder|Memory card
+422,Projector|Screen
+423,Camera|Memory card|Tripod
+424,Camera|Memory card|Tripod
+425,Audio recorder|Memory card|Microphone
+426,Projector|Screen
+427,Audio recorder|Microphone
+428,Projector|Screen
+429,Audio recorder|Memory card
+430,Audio recorder|Memory card|Microphone
+431,Camera|Memory card
+432,Camera|Memory card|Microphone
+433,Camera|Memory card|Tripod|Microphone
+434,Camera|Memory card|Tripod
+435,Projector|Screen
+436,Audio recorder|Memory card|Microphone
+437,Projector|Tripod
+438,Audio recorder|Memory card|Microphone
+439,Camera|Memory card
+440,Projector|Screen
+441,Audio recorder|Memory card|Tripod|Microphone
+442,Camera|Memory card|Tripod
+443,Camera|Memory card|Tripod
+444,Camera|Memory card|Microphone
+445,Projector|Screen
+446,Camera|Memory card|Tripod
+447,Camera|Memory card|Tripod
+448,Audio recorder|Memory card|Microphone
+449,Camera|Tripod
+450,Camera|Memory card
+451,Audio recorder|Memory card
+452,Audio recorder|Memory card
+453,Camera|Tripod|Microphone
+454,Audio recorder|Memory card|Microphone
+455,Camera|Memory card
+456,Camera|Memory card|Tripod|Microphone
+457,Camera|Memory card
+458,Camera|Memory card
+459,Audio recorder|Memory card|Microphone
+460,Audio recorder|Memory card|Tripod|Microphone
+461,Projector
+462,Camera|Memory card|Tripod
+463,Camera|Memory card
+464,Audio recorder|Memory card|Tripod|Microphone
+465,Camera
+466,Camera|Tripod
+467,Camera|Memory card
+468,Projector|Tripod|Screen
+469,Camera|Tripod|Microphone
+470,Audio recorder|Memory card|Tripod|Microphone
+471,Audio recorder|Microphone
+472,Audio recorder|Memory card
+473,Camera|Tripod
+474,Audio recorder|Memory card|Microphone
+475,Camera|Memory card|Tripod
+476,Projector|Screen
+477,Projector|Tripod|Screen
+478,Audio recorder|Microphone
+479,Projector|Screen
+480,Audio recorder|Memory card|Microphone
+481,Projector|Screen
+482,Projector
+483,Audio recorder|Microphone
+484,Projector|Screen
+485,Projector|Memory card|Screen
+486,Camera|Memory card|Tripod
+487,Camera|Memory card|Tripod
+488,Camera|Tripod
+489,Camera|Microphone|Screen
+490,Camera|Memory card|Tripod
+491,Audio recorder|Memory card|Tripod
+492,Camera|Memory card|Tripod
+493,Audio recorder|Memory card|Microphone
+494,Projector|Screen
+495,Audio recorder
+496,Audio recorder|Memory card|Microphone
+497,Camera|Memory card
+498,Camera|Memory card|Tripod
+499,Projector|Memory card|Screen
+500,Camera
+501,Projector|Microphone
+502,Camera|Memory card|Tripod|Microphone
+503,Audio recorder|Memory card|Tripod|Microphone
+504,Audio recorder|Microphone
+505,Camera|Memory card
+506,Audio recorder|Memory card|Microphone
+507,Camera|Memory card
+508,Camera|Memory card
+509,Audio recorder|Memory card
+510,Camera|Memory card
+511,Camera
+512,Camera|Memory card
+513,Camera|Memory card|Tripod
+514,Camera|Memory card|Tripod
+515,Camera|Memory card|Microphone
+516,Camera|Memory card
+517,Camera|Memory card
+518,Camera|Tripod
+519,Camera|Memory card|Tripod
+520,Projector|Memory card
+521,Camera
+522,Audio recorder|Memory card
+523,Projector|Memory card|Screen
+524,Projector|Screen
+525,Camera|Memory card|Tripod
+526,Audio recorder|Memory card
+527,Audio recorder|Memory card|Microphone
+528,Camera|Tripod
+529,Audio recorder|Tripod
+530,Audio recorder
+531,Camera|Memory card
+532,Camera|Memory card
+533,Camera|Memory card
+534,Audio recorder|Memory card
+535,Projector|Screen
+536,Camera|Tripod
+537,Projector
+538,Camera|Tripod
+539,Camera|Tripod
+540,Projector
+541,Projector|Screen
+542,Projector|Screen
+543,Projector|Tripod
+544,Projector|Screen
+545,Camera|Memory card|Tripod
+546,Camera|Memory card|Tripod
+547,Audio recorder|Microphone
+548,Projector|Screen
+549,Camera|Tripod
+550,Camera|Memory card|Tripod
+551,Camera|Memory card
+552,Projector|Memory card|Screen
+553,Camera|Tripod
+554,Camera|Memory card|Tripod
+555,Camera|Memory card|Tripod
+556,Audio recorder|Memory card
+557,Audio recorder
+558,Audio recorder|Microphone
+559,Camera|Memory card
+560,Audio recorder|Memory card
+561,Camera|Memory card
+562,Camera|Memory card|Microphone
+563,Audio recorder|Memory card
+564,Projector|Screen
+565,Camera|Memory card
+566,Camera|Memory card
+567,Projector|Screen
+568,Camera|Memory card|Tripod
+569,Camera|Tripod
+570,Audio recorder|Microphone
+571,Audio recorder|Memory card|Tripod|Microphone|Screen
+572,Projector|Screen
+573,Camera|Memory card
+574,Audio recorder|Memory card
+575,Projector|Screen
+576,Projector|Screen
+577,Audio recorder|Memory card|Tripod|Microphone
+578,Audio recorder|Memory card|Microphone
+579,Audio recorder|Memory card|Microphone
+580,Camera|Memory card|Tripod
+581,Camera|Memory card|Tripod
+582,Projector
+583,Camera|Memory card|Tripod|Microphone
+584,Audio recorder|Microphone
+585,Camera|Memory card
+586,Projector|Screen
+587,Camera|Memory card|Tripod|Microphone
+588,Camera|Memory card|Tripod|Microphone
+589,Camera|Memory card
+590,Camera|Tripod
+591,Projector|Memory card|Screen
+592,Audio recorder|Memory card|Microphone
+593,Camera|Tripod
+594,Projector
+595,Camera|Memory card|Tripod
+596,Camera|Memory card|Tripod
+597,Camera|Tripod
+598,Audio recorder|Memory card
+599,Audio recorder|Memory card|Microphone
+600,Camera|Tripod|Microphone

@@ -1,0 +1,350 @@
+{
+  "baskets": 600,
+  "counts": {
+    "Camera": 289,
+    "Memory card": 373,
+    "Tripod": 215,
+    "Projector": 139,
+    "Audio recorder": 172,
+    "Microphone": 158,
+    "Screen": 108
+  },
+  "rules": [
+    {
+      "anchor": "Audio recorder",
+      "companion": "Camera",
+      "count": 0,
+      "support": 0.0,
+      "confidence": 0.0,
+      "lift": 0.0
+    },
+    {
+      "anchor": "Audio recorder",
+      "companion": "Memory card",
+      "count": 132,
+      "support": 0.22,
+      "confidence": 0.7674418604651163,
+      "lift": 1.2344909283621173
+    },
+    {
+      "anchor": "Audio recorder",
+      "companion": "Microphone",
+      "count": 111,
+      "support": 0.185,
+      "confidence": 0.6453488372093024,
+      "lift": 2.4506917868707685
+    },
+    {
+      "anchor": "Audio recorder",
+      "companion": "Projector",
+      "count": 0,
+      "support": 0.0,
+      "confidence": 0.0,
+      "lift": 0.0
+    },
+    {
+      "anchor": "Audio recorder",
+      "companion": "Screen",
+      "count": 5,
+      "support": 0.008333333333333333,
+      "confidence": 0.029069767441860465,
+      "lift": 0.16149870801033592
+    },
+    {
+      "anchor": "Audio recorder",
+      "companion": "Tripod",
+      "count": 27,
+      "support": 0.045,
+      "confidence": 0.1569767441860465,
+      "lift": 0.43807463493780424
+    },
+    {
+      "anchor": "Camera",
+      "companion": "Audio recorder",
+      "count": 0,
+      "support": 0.0,
+      "confidence": 0.0,
+      "lift": 0.0
+    },
+    {
+      "anchor": "Camera",
+      "companion": "Memory card",
+      "count": 222,
+      "support": 0.37,
+      "confidence": 0.7681660899653979,
+      "lift": 1.2356559087915249
+    },
+    {
+      "anchor": "Camera",
+      "companion": "Microphone",
+      "count": 40,
+      "support": 0.06666666666666667,
+      "confidence": 0.1384083044982699,
+      "lift": 0.5256011563225439
+    },
+    {
+      "anchor": "Camera",
+      "companion": "Projector",
+      "count": 0,
+      "support": 0.0,
+      "confidence": 0.0,
+      "lift": 0.0
+    },
+    {
+      "anchor": "Camera",
+      "companion": "Screen",
+      "count": 10,
+      "support": 0.016666666666666666,
+      "confidence": 0.03460207612456748,
+      "lift": 0.1922337562475971
+    },
+    {
+      "anchor": "Camera",
+      "companion": "Tripod",
+      "count": 175,
+      "support": 0.2916666666666667,
+      "confidence": 0.6055363321799307,
+      "lift": 1.6898688339905046
+    },
+    {
+      "anchor": "Memory card",
+      "companion": "Audio recorder",
+      "count": 132,
+      "support": 0.22,
+      "confidence": 0.353887399463807,
+      "lift": 1.2344909283621173
+    },
+    {
+      "anchor": "Memory card",
+      "companion": "Camera",
+      "count": 222,
+      "support": 0.37,
+      "confidence": 0.5951742627345844,
+      "lift": 1.2356559087915249
+    },
+    {
+      "anchor": "Memory card",
+      "companion": "Microphone",
+      "count": 118,
+      "support": 0.19666666666666666,
+      "confidence": 0.3163538873994638,
+      "lift": 1.2013438762004955
+    },
+    {
+      "anchor": "Memory card",
+      "companion": "Projector",
+      "count": 19,
+      "support": 0.03166666666666667,
+      "confidence": 0.05093833780160858,
+      "lift": 0.21987771712924567
+    },
+    {
+      "anchor": "Memory card",
+      "companion": "Screen",
+      "count": 25,
+      "support": 0.041666666666666664,
+      "confidence": 0.06702412868632708,
+      "lift": 0.37235627047959485
+    },
+    {
+      "anchor": "Memory card",
+      "companion": "Tripod",
+      "count": 159,
+      "support": 0.265,
+      "confidence": 0.4262734584450402,
+      "lift": 1.1896003491489495
+    },
+    {
+      "anchor": "Microphone",
+      "companion": "Audio recorder",
+      "count": 111,
+      "support": 0.185,
+      "confidence": 0.7025316455696202,
+      "lift": 2.4506917868707685
+    },
+    {
+      "anchor": "Microphone",
+      "companion": "Camera",
+      "count": 40,
+      "support": 0.06666666666666667,
+      "confidence": 0.25316455696202533,
+      "lift": 0.5256011563225439
+    },
+    {
+      "anchor": "Microphone",
+      "companion": "Memory card",
+      "count": 118,
+      "support": 0.19666666666666666,
+      "confidence": 0.7468354430379747,
+      "lift": 1.2013438762004955
+    },
+    {
+      "anchor": "Microphone",
+      "companion": "Projector",
+      "count": 7,
+      "support": 0.011666666666666667,
+      "confidence": 0.04430379746835443,
+      "lift": 0.19123941353246518
+    },
+    {
+      "anchor": "Microphone",
+      "companion": "Screen",
+      "count": 9,
+      "support": 0.015,
+      "confidence": 0.056962025316455694,
+      "lift": 0.31645569620253167
+    },
+    {
+      "anchor": "Microphone",
+      "companion": "Tripod",
+      "count": 39,
+      "support": 0.065,
+      "confidence": 0.2468354430379747,
+      "lift": 0.6888430968501619
+    },
+    {
+      "anchor": "Projector",
+      "companion": "Audio recorder",
+      "count": 0,
+      "support": 0.0,
+      "confidence": 0.0,
+      "lift": 0.0
+    },
+    {
+      "anchor": "Projector",
+      "companion": "Camera",
+      "count": 0,
+      "support": 0.0,
+      "confidence": 0.0,
+      "lift": 0.0
+    },
+    {
+      "anchor": "Projector",
+      "companion": "Memory card",
+      "count": 19,
+      "support": 0.03166666666666667,
+      "confidence": 0.1366906474820144,
+      "lift": 0.21987771712924567
+    },
+    {
+      "anchor": "Projector",
+      "companion": "Microphone",
+      "count": 7,
+      "support": 0.011666666666666667,
+      "confidence": 0.050359712230215826,
+      "lift": 0.19123941353246518
+    },
+    {
+      "anchor": "Projector",
+      "companion": "Screen",
+      "count": 93,
+      "support": 0.155,
+      "confidence": 0.6690647482014388,
+      "lift": 3.7170263788968825
+    },
+    {
+      "anchor": "Projector",
+      "companion": "Tripod",
+      "count": 13,
+      "support": 0.021666666666666667,
+      "confidence": 0.09352517985611511,
+      "lift": 0.26100050192404217
+    },
+    {
+      "anchor": "Screen",
+      "companion": "Audio recorder",
+      "count": 5,
+      "support": 0.008333333333333333,
+      "confidence": 0.046296296296296294,
+      "lift": 0.16149870801033592
+    },
+    {
+      "anchor": "Screen",
+      "companion": "Camera",
+      "count": 10,
+      "support": 0.016666666666666666,
+      "confidence": 0.09259259259259259,
+      "lift": 0.1922337562475971
+    },
+    {
+      "anchor": "Screen",
+      "companion": "Memory card",
+      "count": 25,
+      "support": 0.041666666666666664,
+      "confidence": 0.23148148148148148,
+      "lift": 0.37235627047959485
+    },
+    {
+      "anchor": "Screen",
+      "companion": "Microphone",
+      "count": 9,
+      "support": 0.015,
+      "confidence": 0.08333333333333333,
+      "lift": 0.31645569620253167
+    },
+    {
+      "anchor": "Screen",
+      "companion": "Projector",
+      "count": 93,
+      "support": 0.155,
+      "confidence": 0.8611111111111112,
+      "lift": 3.7170263788968825
+    },
+    {
+      "anchor": "Screen",
+      "companion": "Tripod",
+      "count": 20,
+      "support": 0.03333333333333333,
+      "confidence": 0.18518518518518517,
+      "lift": 0.5167958656330749
+    },
+    {
+      "anchor": "Tripod",
+      "companion": "Audio recorder",
+      "count": 27,
+      "support": 0.045,
+      "confidence": 0.12558139534883722,
+      "lift": 0.43807463493780424
+    },
+    {
+      "anchor": "Tripod",
+      "companion": "Camera",
+      "count": 175,
+      "support": 0.2916666666666667,
+      "confidence": 0.813953488372093,
+      "lift": 1.6898688339905046
+    },
+    {
+      "anchor": "Tripod",
+      "companion": "Memory card",
+      "count": 159,
+      "support": 0.265,
+      "confidence": 0.7395348837209302,
+      "lift": 1.1896003491489495
+    },
+    {
+      "anchor": "Tripod",
+      "companion": "Microphone",
+      "count": 39,
+      "support": 0.065,
+      "confidence": 0.1813953488372093,
+      "lift": 0.6888430968501619
+    },
+    {
+      "anchor": "Tripod",
+      "companion": "Projector",
+      "count": 13,
+      "support": 0.021666666666666667,
+      "confidence": 0.06046511627906977,
+      "lift": 0.26100050192404217
+    },
+    {
+      "anchor": "Tripod",
+      "companion": "Screen",
+      "count": 20,
+      "support": 0.03333333333333333,
+      "confidence": 0.09302325581395349,
+      "lift": 0.5167958656330749
+    }
+  ]
+}
